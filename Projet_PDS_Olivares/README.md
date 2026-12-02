@@ -21,8 +21,4 @@ We study how home advantage varies across Ligue 1 and the Premier League, over t
 
 The home–away win gap was 13.7 percentage points in Ligue 1 and 6.1 in the Premier League. The weekly forecast is exploratory because the dataset covers a single season. The raw gap can reflect team strength and the stadium mapping uses each club's usual home ground.
 
-Match data come from [Football-Data.co.uk](https://football-data.co.uk/downloadm.php). Each coordinate source is listed in the CSV. Data are used for educational purposes only.
-
-## Demo
-
-Define the home–away win gap, compare the two leagues, explain the strongest association rule, compare the forecast and baseline errors, then use the dashboard to show the stadium clusters.
+Match data come from [Football-Data.co.uk](https://football-data.co.uk/downloadm.php). Each coordinate source is listed in the CSV.
